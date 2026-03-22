@@ -1,0 +1,8 @@
+django==6.0.3 
+django-environ== 0.13.0 
+django-cors-headers==4.9.0 
+djangorestframework==3.17.0 
+pillow==12.1.1 
+django-storages==1.14.1
+django-ckeditor==6.7.3
+psycopg2==2.9.11
